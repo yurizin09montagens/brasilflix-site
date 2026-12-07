@@ -1,0 +1,193 @@
+
+/* =================================
+   PAGINA DE DOWNLOAD
+================================= */
+
+.download-hero {
+    text-align: center;
+    padding: 90px 8% 60px;
+    background:
+        radial-gradient(ellipse at center, #30205e 0%, transparent 65%);
+}
+
+.download-hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    margin: 20px 0;
+}
+
+.download-hero h1 span {
+    color: #9b7aff;
+}
+
+.download-hero p {
+    color: #a5adc0;
+    line-height: 1.7;
+}
+
+/* AVISO DE TESTES */
+
+.testing-section {
+    padding: 20px 8% 50px;
+}
+
+.testing-box {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 30px;
+    background: #292014;
+    border: 1px solid #795b2c;
+    border-radius: 15px;
+}
+
+.testing-icon {
+    font-size: 35px;
+}
+
+.testing-label {
+    color: #fbbf24;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.testing-box h2 {
+    margin: 10px 0 15px;
+    font-size: 23px;
+}
+
+.testing-box p {
+    color: #d5c7a9;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+/* CARTAO DE DOWNLOAD */
+
+.download-products {
+    padding: 40px 8% 90px;
+}
+
+.download-card {
+    max-width: 550px;
+    margin: auto;
+    padding: 45px 35px;
+    text-align: center;
+    background: linear-gradient(145deg, #151a30, #21173d);
+    border: 1px solid #45406d;
+    border-radius: 20px;
+}
+
+.product-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.product-platform {
+    color: #a78bfa;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.download-card h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.download-card > p {
+    color: #a5adc0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.product-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.product-details span {
+    color: #c4b5fd;
+    background: #292343;
+    padding: 9px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.download-note {
+    font-size: 11px;
+    margin-top: 25px;
+    color: #858da2;
+    line-height: 1.7;
+}
+
+/* FUTUROS SISTEMAS */
+
+.future-section {
+    padding: 60px 8% 100px;
+    text-align: center;
+    background: #0d1120;
+}
+
+.future-section > h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.future-section > p {
+    color: #a5adc0;
+    margin-bottom: 35px;
+}
+
+.future-card {
+    max-width: 350px;
+    margin: auto;
+    padding: 30px;
+    background: #151a2b;
+    border: 1px solid #30364c;
+    border-radius: 15px;
+}
+
+.future-card > span:first-child {
+    font-size: 40px;
+}
+
+.future-card h3 {
+    margin: 15px 0;
+}
+
+.future-card p {
+    color: #a5adc0;
+    margin-bottom: 20px;
+}
+
+.coming-soon {
+    display: inline-block;
+    color: #c4b5fd;
+    background: #30234f;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .testing-box {
+        flex-direction: column;
+        padding: 23px;
+    }
+
+    .download-card {
+        padding: 35px 20px;
+    }
+
+    .testing-box h2 {
+        font-size: 20px;
+    }
+}
